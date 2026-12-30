@@ -51,5 +51,58 @@ export const PROJECTS_DATA = [
       "Secured the backend architecture using JWT authentication and custom middleware to enforce strict Role-Based Access Control (RBAC) across protected API routes.",
       "Strengthened backend security by validating API requests with Zod and enforcing rate limiting on authentication routes to reduce brute-force attack risks."
     ]
+  },
+  {
+    id: "evidentia",
+    title: "Evidentia",
+    tagline: "Vision-Grounded PDF Question Answering",
+    image: "https://images.unsplash.com/photo-1456324504439-367cee3b3c32?q=80&w=800&auto=format&fit=crop",
+    status: "Production",
+    description: "A vision-grounded RAG system for asking cited questions about PDFs, including scanned pages, charts, diagrams, and figures. Built with hybrid retrieval, page-level vision, reranking, and persistent Qdrant storage.",
+    techStack: ["Python", "Streamlit", "LangChain", "Qdrant", "Groq", "Docling", "PyTorch"],
+    github: "https://github.com/ayushgarg2005/PDF-Chatbot",
+    liveDemo: "https://github.com/ayushgarg2005/PDF-Chatbot",
+    features: [
+      "Built a Streamlit PDF assistant that delivers cited answers across text, tables, scanned pages, charts, diagrams, and embedded figures.",
+      "Combined BGE-M3 dense vectors, BM25 sparse retrieval, RRF fusion, and cross-encoder reranking for hybrid document search.",
+      "Added page-image retrieval with SigLIP and vision verification so the system only displays figures that match the user's question.",
+      "Used Docling and pypdfium2 to detect text regions and vector drawings, preserving page-level evidence and exact source locations.",
+      "Persisted documents, page images, chat memory, and vector collections in Qdrant, with token-budget enforcement for Groq model usage."
+    ]
+  },
+  {
+    id: "ai-video-assistant",
+    title: "AI Video Assistant",
+    tagline: "Video Intelligence and Q&A Platform",
+    image: "https://images.unsplash.com/photo-1536240478700-b869070f9279?q=80&w=800&auto=format&fit=crop",
+    status: "Production",
+    description: "A Streamlit application that transcribes videos and audio, generates summaries and titles, extracts decisions and action items, and enables retrieval-augmented questions across meeting content.",
+    techStack: ["Python", "Streamlit", "Whisper", "LangChain", "Groq", "FAISS"],
+    github: "https://github.com/ayushgarg2005/AI-Video-Assistant",
+    liveDemo: "https://github.com/ayushgarg2005/AI-Video-Assistant",
+    features: [
+      "Processes video and audio uploads into transcripts for meeting and lecture analysis.",
+      "Generates structured summaries, titles, action items, key decisions, and follow-up questions.",
+      "Provides conversational retrieval-augmented Q&A over the full extracted transcript.",
+      "Builds a focused Streamlit interface for upload, progress, analysis, and chat workflows."
+    ]
+  },
+  {
+    id: "image-captioning",
+    title: "Image Captioning with Attention",
+    tagline: "Vision-to-Language Deep Learning Model",
+    image: "https://images.unsplash.com/photo-1535378917042-10a22c95931a?q=80&w=800&auto=format&fit=crop",
+    status: "Production",
+    description: "An attention-based PyTorch image captioning model that combines pretrained ResNet-18 spatial features with Bahdanau attention and an LSTM decoder to generate and visualize Flickr8k captions.",
+    techStack: ["Python", "PyTorch", "ResNet-18", "LSTM", "Bahdanau Attention", "Jupyter"],
+    github: "https://github.com/ayushgarg2005/Image-Captioning-Model",
+    liveDemo: "https://github.com/ayushgarg2005/Image-Captioning-Model",
+    features: [
+      "Uses pretrained ResNet-18 to retain a 49-region spatial feature grid for attention over image regions.",
+      "Combines spatial features with an LSTM decoder through Bahdanau attention to generate natural-language captions.",
+      "Trains on the Flickr8k dataset with teacher forcing, padding, unknown-word handling, and cross-entropy loss.",
+      "Visualizes generated attention weights as 7 x 7 heatmaps for each decoded word.",
+      "Provides a Colab-ready notebook that supports CUDA acceleration and automatic CPU fallback."
+    ]
   }
 ];
